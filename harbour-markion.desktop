@@ -1,0 +1,30 @@
+[Desktop Entry]
+Type=Application
+X-Nemo-Application-Type=silica-qt5
+Icon=harbour-markion
+Exec=harbour-markion %U
+Name=Markion
+Comment=Markdown reader
+Comment[da]=Markdown-læser
+Comment[de]=Markdown-Reader
+Comment[es]=Lector de Markdown
+Comment[et]=Markdowni lugeja
+Comment[fi]=Markdown-lukija
+Comment[fr]=Lecteur Markdown
+Comment[is]=Markdown-lesari
+Comment[it]=Lettore Markdown
+Comment[lt]=Markdown skaityklė
+Comment[lv]=Markdown lasītājs
+Comment[nb]=Markdown-leser
+Comment[pl]=Czytnik Markdown
+Comment[sv]=Markdown-läsare
+MimeType=text/markdown;text/x-markdown;
+X-Maemo-Service=local.markion.Markion
+X-Maemo-Object-Path=/local/markion/Markion
+X-Maemo-Method=local.markion.Markion.openFiles
+
+[X-Sailjail]
+OrganizationName=local.markion
+ApplicationName=Markion
+Permissions=Documents;Downloads;RemovableMedia
+ExecDBus=harbour-markion

@@ -1,0 +1,17 @@
+# In-tree SDK build output
+*.o
+moc_*.cpp
+*.moc
+Makefile
+.qmake.stash
+/harbour-markion
+/RPMS/
+/translations/*.qm
+/tests/build/
+/tests/gui/build/
+/documentation.list
+qemu_*.core
+/tests/dbus/build/
+
+# Built packages are published as GitHub releases, not committed
+/artifacts/
