@@ -142,6 +142,10 @@ The tests run in the SDK build shell (aarch64 under qemu). If `sfdk` is not on y
   line.
 - Editing, Mermaid diagrams, LaTeX and HTML rendering are out of scope.
 
+## Privacy
+
+See [Privacy Policy](PRIVACY.md).
+
 ## Development and AI disclosure
 
 This project was created primarily for my own use and is shared publicly in case others find it useful.
