@@ -11,7 +11,7 @@
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="43"/>
         <source>A native Markdown reader for Sailfish OS.</source>
-        <translation>Natiivi Markdown-lukija Sailfish OS:lle.</translation>
+        <translation>Sailfish OS:lle tehty Markdown-lukija.</translation>
     </message>
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="53"/>
@@ -21,12 +21,12 @@
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="56"/>
         <source>Privacy</source>
-        <translation>Yksityisyys</translation>
+        <translation>Tietosuoja</translation>
     </message>
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="63"/>
         <source>Markion works offline. It has no network access, collects no data and never loads remote images. Links to websites open in the browser only when you confirm.</source>
-        <translation>Markion toimii offline-tilassa. Sillä ei ole verkkoyhteyttä, se ei kerää tietoja eikä lataa koskaan kuvia verkosta. Linkit verkkosivuille avautuvat selaimessa vasta vahvistuksesi jälkeen.</translation>
+        <translation>Markion toimii ilman verkkoyhteyttä. Sillä ei ole pääsyä verkkoon, se ei kerää tietoja eikä koskaan lataa kuvia verkosta. Linkit verkkosivustoille avautuvat selaimeen vasta, kun vahvistat sen.</translation>
     </message>
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="66"/>
@@ -52,16 +52,6 @@
         <location filename="../qml/pages/AboutPage.qml" line="79"/>
         <source>Licenses</source>
         <translation>Lisenssit</translation>
-    </message>
-    <message>
-        <location filename="../qml/pages/AboutPage.qml" line="86"/>
-        <source>Markion is released under the MIT license.</source>
-        <translation>Markion on julkaistu MIT-lisenssillä.</translation>
-    </message>
-    <message>
-        <location filename="../qml/pages/AboutPage.qml" line="87"/>
-        <source>Markdown is parsed with MD4C 0.5.2, © Martin Mitáš and contributors, MIT license.</source>
-        <translation>Markdown jäsennetään MD4C 0.5.2:lla, © Martin Mitáš ja muut tekijät, MIT-lisenssi.</translation>
     </message>
 </context>
 <context>
@@ -266,7 +256,7 @@
     <message>
         <location filename="../qml/pages/DocumentPage.qml" line="479"/>
         <source>Cancel</source>
-        <translation>Peruuta</translation>
+        <translation>Peru</translation>
     </message>
 </context>
 <context>
@@ -284,7 +274,7 @@
     <message>
         <location filename="../qml/pages/LinkDialog.qml" line="32"/>
         <source>Cancel</source>
-        <translation>Peruuta</translation>
+        <translation>Peru</translation>
     </message>
     <message>
         <location filename="../qml/pages/LinkDialog.qml" line="32"/>
@@ -324,7 +314,7 @@
     <message>
         <location filename="../qml/pages/LinkDialog.qml" line="70"/>
         <source>The link points to a folder or to a file that is not Markdown. Markion does not hand files to other apps.</source>
-        <translation>Linkki osoittaa kansioon tai tiedostoon, joka ei ole Markdownia. Markion ei luovuta tiedostoja muille sovelluksille.</translation>
+        <translation>Linkki osoittaa kansioon tai tiedostoon, joka ei ole Markdownia. Markion ei välitä tiedostoja muille sovelluksille.</translation>
     </message>
     <message>
         <location filename="../qml/pages/LinkDialog.qml" line="75"/>
@@ -347,7 +337,7 @@
     <message>
         <location filename="../src/document.cpp" line="393"/>
         <source>The file does not exist, or Markion is not allowed to open files in this location. Markion can read files in your Documents and Downloads folders and on memory cards.</source>
-        <translation>Tiedostoa ei ole olemassa, tai Markion ei saa avata tiedostoja tästä sijainnista. Markion voi lukea tiedostoja Asiakirjat- ja Lataukset-kansioista sekä muistikorteilta.</translation>
+        <translation>Tiedostoa ei ole olemassa, tai Markion ei saa avata tiedostoja tästä sijainnista. Markion voi lukea tiedostoja Documents- ja Downloads-kansioista sekä muistikorteilta.</translation>
     </message>
     <message>
         <location filename="../src/document.cpp" line="396"/>
@@ -505,7 +495,7 @@
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="144"/>
         <source>A fine matte grain over the background of all pages and the cover.</source>
-        <translation>Hienojakoinen, matta rakeisuus kaikkien sivujen ja kannen taustalla.</translation>
+        <translation>Hienojakoinen, matta rakeisuus kaikkien sivujen ja kansilehden taustalla.</translation>
     </message>
 </context>
 <context>
@@ -578,7 +568,7 @@
     <message>
         <location filename="../qml/pages/StartPage.qml" line="160"/>
         <source>No recent documents</source>
-        <translation>Ei viimeisimpiä asiakirjoja</translation>
+        <translation>Ei äskettäin avattuja asiakirjoja</translation>
     </message>
     <message>
         <location filename="../qml/pages/StartPage.qml" line="161"/>

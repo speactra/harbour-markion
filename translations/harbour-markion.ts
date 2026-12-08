@@ -53,16 +53,6 @@
         <source>Licenses</source>
         <translation type="unfinished"></translation>
     </message>
-    <message>
-        <location filename="../qml/pages/AboutPage.qml" line="86"/>
-        <source>Markion is released under the MIT license.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../qml/pages/AboutPage.qml" line="87"/>
-        <source>Markdown is parsed with MD4C 0.5.2, © Martin Mitáš and contributors, MIT license.</source>
-        <translation type="unfinished"></translation>
-    </message>
 </context>
 <context>
     <name>BlockDelegate</name>

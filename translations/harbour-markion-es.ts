@@ -11,7 +11,7 @@
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="43"/>
         <source>A native Markdown reader for Sailfish OS.</source>
-        <translation>Un lector de Markdown nativo para Sailfish OS.</translation>
+        <translation>Un lector de Markdown diseñado para Sailfish OS.</translation>
     </message>
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="53"/>
@@ -31,7 +31,7 @@
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="66"/>
         <source>Development &amp; AI Disclosure</source>
-        <translation>Desarrollo y declaración sobre IA</translation>
+        <translation>Desarrollo y uso de IA</translation>
     </message>
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="74"/>
@@ -46,22 +46,12 @@
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="76"/>
         <source>This is a personal project, not a commercial product. It is provided as-is, without guarantees of ongoing maintenance, support, or suitability for any particular purpose.</source>
-        <translation>Este es un proyecto personal, no un producto comercial. Se ofrece tal cual, sin garantías de mantenimiento continuo, soporte ni idoneidad para ningún propósito concreto.</translation>
+        <translation>Este es un proyecto personal, no un producto comercial. Se ofrece tal cual, sin garantías de mantenimiento continuo, soporte ni idoneidad para un fin determinado.</translation>
     </message>
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="79"/>
         <source>Licenses</source>
         <translation>Licencias</translation>
-    </message>
-    <message>
-        <location filename="../qml/pages/AboutPage.qml" line="86"/>
-        <source>Markion is released under the MIT license.</source>
-        <translation>Markion se publica bajo la licencia MIT.</translation>
-    </message>
-    <message>
-        <location filename="../qml/pages/AboutPage.qml" line="87"/>
-        <source>Markdown is parsed with MD4C 0.5.2, © Martin Mitáš and contributors, MIT license.</source>
-        <translation>El Markdown se analiza con MD4C 0.5.2, © Martin Mitáš y colaboradores, licencia MIT.</translation>
     </message>
 </context>
 <context>
@@ -324,7 +314,7 @@
     <message>
         <location filename="../qml/pages/LinkDialog.qml" line="70"/>
         <source>The link points to a folder or to a file that is not Markdown. Markion does not hand files to other apps.</source>
-        <translation>El enlace apunta a una carpeta o a un archivo que no es Markdown. Markion no entrega archivos a otras aplicaciones.</translation>
+        <translation>El enlace apunta a una carpeta o a un archivo que no es Markdown. Markion no pasa archivos a otras aplicaciones.</translation>
     </message>
     <message>
         <location filename="../qml/pages/LinkDialog.qml" line="75"/>
@@ -347,7 +337,7 @@
     <message>
         <location filename="../src/document.cpp" line="393"/>
         <source>The file does not exist, or Markion is not allowed to open files in this location. Markion can read files in your Documents and Downloads folders and on memory cards.</source>
-        <translation>El archivo no existe o Markion no tiene permiso para abrir archivos en esta ubicación. Markion puede leer archivos de tus carpetas Documentos y Descargas y de tarjetas de memoria.</translation>
+        <translation>El archivo no existe o Markion no tiene permiso para abrir archivos en esta ubicación. Markion puede leer archivos de tus carpetas Documents y Downloads y de tarjetas de memoria.</translation>
     </message>
     <message>
         <location filename="../src/document.cpp" line="396"/>

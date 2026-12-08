@@ -11,7 +11,7 @@
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="43"/>
         <source>A native Markdown reader for Sailfish OS.</source>
-        <translation>En indbygget Markdown-læser til Sailfish OS.</translation>
+        <translation>En Markdown-læser udviklet til Sailfish OS.</translation>
     </message>
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="53"/>
@@ -31,7 +31,7 @@
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="66"/>
         <source>Development &amp; AI Disclosure</source>
-        <translation>Udvikling og AI-oplysning</translation>
+        <translation>Udvikling og brug af AI</translation>
     </message>
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="74"/>
@@ -52,16 +52,6 @@
         <location filename="../qml/pages/AboutPage.qml" line="79"/>
         <source>Licenses</source>
         <translation>Licenser</translation>
-    </message>
-    <message>
-        <location filename="../qml/pages/AboutPage.qml" line="86"/>
-        <source>Markion is released under the MIT license.</source>
-        <translation>Markion er udgivet under MIT-licensen.</translation>
-    </message>
-    <message>
-        <location filename="../qml/pages/AboutPage.qml" line="87"/>
-        <source>Markdown is parsed with MD4C 0.5.2, © Martin Mitáš and contributors, MIT license.</source>
-        <translation>Markdown fortolkes med MD4C 0.5.2, © Martin Mitáš og bidragydere, MIT-licens.</translation>
     </message>
 </context>
 <context>
@@ -266,7 +256,7 @@
     <message>
         <location filename="../qml/pages/DocumentPage.qml" line="479"/>
         <source>Cancel</source>
-        <translation>Annullér</translation>
+        <translation>Annuller</translation>
     </message>
 </context>
 <context>
@@ -284,7 +274,7 @@
     <message>
         <location filename="../qml/pages/LinkDialog.qml" line="32"/>
         <source>Cancel</source>
-        <translation>Annullér</translation>
+        <translation>Annuller</translation>
     </message>
     <message>
         <location filename="../qml/pages/LinkDialog.qml" line="32"/>
@@ -347,7 +337,7 @@
     <message>
         <location filename="../src/document.cpp" line="393"/>
         <source>The file does not exist, or Markion is not allowed to open files in this location. Markion can read files in your Documents and Downloads folders and on memory cards.</source>
-        <translation>Filen findes ikke, eller Markion har ikke lov til at åbne filer på denne placering. Markion kan læse filer i dine mapper Dokumenter og Overførsler samt på hukommelseskort.</translation>
+        <translation>Filen findes ikke, eller Markion har ikke lov til at åbne filer på denne placering. Markion kan læse filer i mapperne Documents og Downloads samt på hukommelseskort.</translation>
     </message>
     <message>
         <location filename="../src/document.cpp" line="396"/>
@@ -578,7 +568,7 @@
     <message>
         <location filename="../qml/pages/StartPage.qml" line="160"/>
         <source>No recent documents</source>
-        <translation>Ingen seneste dokumenter</translation>
+        <translation>Ingen nyligt åbnede dokumenter</translation>
     </message>
     <message>
         <location filename="../qml/pages/StartPage.qml" line="161"/>

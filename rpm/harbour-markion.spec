@@ -1,7 +1,7 @@
 Name:       harbour-markion
 Summary:    Markdown reader for Sailfish OS
 Version:    1.3.0
-Release:    2
+Release:    3
 License:    MIT
 URL:        https://github.com/speactra/harbour-markion
 Source0:    %{name}-%{version}.tar.bz2
@@ -43,6 +43,11 @@ desktop-file-install --delete-original --dir %{buildroot}%{_datadir}/application
 %{_datadir}/icons/hicolor/*/apps/%{name}.png
 
 %changelog
+* Tue Dec 08 2026 Alexander Eriksson - 1.3.0-3
+- Built against Sailfish OS 5.0, so it installs on 5.0 as well as 5.1.
+- Also built for armv7hl.
+- Reviewed wording and Sailfish OS terms for each language.
+- License notices on the About page are shown in English.
 * Mon Dec 07 2026 Alexander Eriksson - 1.3.0-2
 - Project URL in the package.
 * Mon Dec 07 2026 Alexander Eriksson - 1.3.0-1

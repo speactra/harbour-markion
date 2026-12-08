@@ -11,7 +11,7 @@
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="43"/>
         <source>A native Markdown reader for Sailfish OS.</source>
-        <translation>Innbyggður Markdown-lesari fyrir Sailfish OS.</translation>
+        <translation>Markdown-lesari gerður fyrir Sailfish OS.</translation>
     </message>
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="53"/>
@@ -31,7 +31,7 @@
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="66"/>
         <source>Development &amp; AI Disclosure</source>
-        <translation>Þróun og upplýsingar um gervigreind</translation>
+        <translation>Þróun og notkun gervigreindar</translation>
     </message>
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="74"/>
@@ -46,22 +46,12 @@
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="76"/>
         <source>This is a personal project, not a commercial product. It is provided as-is, without guarantees of ongoing maintenance, support, or suitability for any particular purpose.</source>
-        <translation>Þetta er persónulegt verkefni, ekki söluvara. Það er látið í té eins og það er, án ábyrgðar á áframhaldandi viðhaldi, stuðningi eða hentugleika í nokkrum tilteknum tilgangi.</translation>
+        <translation>Þetta er persónulegt verkefni, ekki söluvara. Það er látið í té eins og það er, án ábyrgðar á áframhaldandi viðhaldi, stuðningi eða hæfi til tiltekinna nota.</translation>
     </message>
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="79"/>
         <source>Licenses</source>
         <translation>Leyfi</translation>
-    </message>
-    <message>
-        <location filename="../qml/pages/AboutPage.qml" line="86"/>
-        <source>Markion is released under the MIT license.</source>
-        <translation>Markion er gefið út með MIT-leyfi.</translation>
-    </message>
-    <message>
-        <location filename="../qml/pages/AboutPage.qml" line="87"/>
-        <source>Markdown is parsed with MD4C 0.5.2, © Martin Mitáš and contributors, MIT license.</source>
-        <translation>Markdown er þáttað með MD4C 0.5.2, © Martin Mitáš og meðhöfundar, MIT-leyfi.</translation>
     </message>
 </context>
 <context>
@@ -251,7 +241,7 @@
     <message>
         <location filename="../qml/pages/DocumentPage.qml" line="461"/>
         <source>Tap another block to select up to it.</source>
-        <translation>Ýttu á annan bálk til að velja að honum.</translation>
+        <translation>Ýttu á annan bálk til að velja fram að honum.</translation>
     </message>
     <message>
         <location filename="../qml/pages/DocumentPage.qml" line="469"/>
@@ -347,7 +337,7 @@
     <message>
         <location filename="../src/document.cpp" line="393"/>
         <source>The file does not exist, or Markion is not allowed to open files in this location. Markion can read files in your Documents and Downloads folders and on memory cards.</source>
-        <translation>Skráin er ekki til, eða Markion hefur ekki heimild til að opna skrár á þessum stað. Markion getur lesið skrár í möppunum Skjöl og Niðurhal og á minniskortum.</translation>
+        <translation>Skráin er ekki til, eða Markion hefur ekki heimild til að opna skrár á þessum stað. Markion getur lesið skrár í möppunum Documents og Downloads og á minniskortum.</translation>
     </message>
     <message>
         <location filename="../src/document.cpp" line="396"/>

@@ -11,7 +11,7 @@
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="43"/>
         <source>A native Markdown reader for Sailfish OS.</source>
-        <translation>En inbyggd Markdown-läsare för Sailfish OS.</translation>
+        <translation>En Markdown-läsare utvecklad för Sailfish OS.</translation>
     </message>
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="53"/>
@@ -26,12 +26,12 @@
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="63"/>
         <source>Markion works offline. It has no network access, collects no data and never loads remote images. Links to websites open in the browser only when you confirm.</source>
-        <translation>Markion fungerar offline. Appen har ingen nätverksåtkomst, samlar inte in några data och laddar aldrig bilder från nätet. Länkar till webbplatser öppnas i webbläsaren först när du bekräftar.</translation>
+        <translation>Markion fungerar offline. Appen har ingen nätverksåtkomst, samlar inte in några data och hämtar aldrig bilder från nätet. Länkar till webbplatser öppnas i webbläsaren först när du bekräftar.</translation>
     </message>
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="66"/>
         <source>Development &amp; AI Disclosure</source>
-        <translation>Utveckling och AI-redovisning</translation>
+        <translation>Utveckling och användning av AI</translation>
     </message>
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="74"/>
@@ -52,16 +52,6 @@
         <location filename="../qml/pages/AboutPage.qml" line="79"/>
         <source>Licenses</source>
         <translation>Licenser</translation>
-    </message>
-    <message>
-        <location filename="../qml/pages/AboutPage.qml" line="86"/>
-        <source>Markion is released under the MIT license.</source>
-        <translation>Markion är utgiven under MIT-licensen.</translation>
-    </message>
-    <message>
-        <location filename="../qml/pages/AboutPage.qml" line="87"/>
-        <source>Markdown is parsed with MD4C 0.5.2, © Martin Mitáš and contributors, MIT license.</source>
-        <translation>Markdown tolkas med MD4C 0.5.2, © Martin Mitáš med flera, MIT-licens.</translation>
     </message>
 </context>
 <context>
@@ -104,7 +94,7 @@
     <message>
         <location filename="../qml/components/BlockDelegate.qml" line="294"/>
         <source>Remote image not loaded. Tap to open it in the browser.</source>
-        <translation>Bilden från nätet har inte laddats. Tryck för att öppna den i webbläsaren.</translation>
+        <translation>Bilden ligger på nätet och har inte lästs in. Tryck för att öppna den i webbläsaren.</translation>
     </message>
     <message>
         <location filename="../qml/components/BlockDelegate.qml" line="295"/>
@@ -347,7 +337,7 @@
     <message>
         <location filename="../src/document.cpp" line="393"/>
         <source>The file does not exist, or Markion is not allowed to open files in this location. Markion can read files in your Documents and Downloads folders and on memory cards.</source>
-        <translation>Filen finns inte, eller så får Markion inte öppna filer på den här platsen. Markion kan läsa filer i mapparna Dokument och Hämtningar samt på minneskort.</translation>
+        <translation>Filen finns inte, eller så får Markion inte öppna filer på den här platsen. Markion kan läsa filer i mapparna Documents och Downloads samt på minneskort.</translation>
     </message>
     <message>
         <location filename="../src/document.cpp" line="396"/>
@@ -578,7 +568,7 @@
     <message>
         <location filename="../qml/pages/StartPage.qml" line="160"/>
         <source>No recent documents</source>
-        <translation>Inga senaste dokument</translation>
+        <translation>Inga nyligen öppnade dokument</translation>
     </message>
     <message>
         <location filename="../qml/pages/StartPage.qml" line="161"/>

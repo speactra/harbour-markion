@@ -11,7 +11,7 @@
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="43"/>
         <source>A native Markdown reader for Sailfish OS.</source>
-        <translation>Savoji „Sailfish OS“ Markdown skaityklė.</translation>
+        <translation>Markdown skaityklė, sukurta „Sailfish OS“ sistemai.</translation>
     </message>
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="53"/>
@@ -36,7 +36,7 @@
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="74"/>
         <source>This project was created primarily for my own use and is shared publicly in case others find it useful.</source>
-        <translation>Šis projektas sukurtas daugiausia mano paties reikmėms ir viešai dalijamasi juo tam atvejui, jei jis pravers ir kitiems.</translation>
+        <translation>Šis projektas sukurtas daugiausia mano asmeninėms reikmėms ir viešai dalijamasi juo tam atvejui, jei jis pravers ir kitiems.</translation>
     </message>
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="75"/>
@@ -52,16 +52,6 @@
         <location filename="../qml/pages/AboutPage.qml" line="79"/>
         <source>Licenses</source>
         <translation>Licencijos</translation>
-    </message>
-    <message>
-        <location filename="../qml/pages/AboutPage.qml" line="86"/>
-        <source>Markion is released under the MIT license.</source>
-        <translation>Markion platinama pagal MIT licenciją.</translation>
-    </message>
-    <message>
-        <location filename="../qml/pages/AboutPage.qml" line="87"/>
-        <source>Markdown is parsed with MD4C 0.5.2, © Martin Mitáš and contributors, MIT license.</source>
-        <translation>Markdown apdorojamas su MD4C 0.5.2, © Martin Mitáš ir bendraautoriai, MIT licencija.</translation>
     </message>
 </context>
 <context>
@@ -347,7 +337,7 @@
     <message>
         <location filename="../src/document.cpp" line="393"/>
         <source>The file does not exist, or Markion is not allowed to open files in this location. Markion can read files in your Documents and Downloads folders and on memory cards.</source>
-        <translation>Failas neegzistuoja arba Markion neleidžiama atverti failų šioje vietoje. Markion gali skaityti failus aplankuose „Dokumentai“ ir „Atsisiuntimai“ bei atminties kortelėse.</translation>
+        <translation>Failas neegzistuoja arba Markion neleidžiama atverti failų šioje vietoje. Markion gali skaityti failus aplankuose „Documents“ ir „Downloads“ bei atminties kortelėse.</translation>
     </message>
     <message>
         <location filename="../src/document.cpp" line="396"/>
@@ -480,7 +470,7 @@
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="107"/>
         <source>Reset</source>
-        <translation>Atkurti</translation>
+        <translation>Atstatyti</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="115"/>

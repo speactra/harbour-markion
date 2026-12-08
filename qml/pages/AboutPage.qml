@@ -83,8 +83,9 @@ Page {
                 width: parent.width - 2 * x
                 wrapMode: Text.Wrap
                 font.pixelSize: Theme.fontSizeSmall
-                text: qsTr("Markion is released under the MIT license.") + "\n\n"
-                      + qsTr("Markdown is parsed with MD4C 0.5.2, © Martin Mitáš and contributors, MIT license.")
+                // License notices stay in English in every language.
+                text: "Markion is released under the MIT license.\n\n"
+                      + "Markdown is parsed with MD4C 0.5.2, © Martin Mitáš and contributors, MIT license."
             }
         }
         VerticalScrollDecorator { }

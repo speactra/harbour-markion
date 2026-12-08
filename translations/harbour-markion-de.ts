@@ -6,12 +6,12 @@
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="20"/>
         <source>About</source>
-        <translation>Info</translation>
+        <translation>Über</translation>
     </message>
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="43"/>
         <source>A native Markdown reader for Sailfish OS.</source>
-        <translation>Ein nativer Markdown-Reader für Sailfish OS.</translation>
+        <translation>Ein für Sailfish OS entwickelter Markdown-Reader.</translation>
     </message>
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="53"/>
@@ -31,7 +31,7 @@
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="66"/>
         <source>Development &amp; AI Disclosure</source>
-        <translation>Entwicklung &amp; KI-Offenlegung</translation>
+        <translation>Entwicklung und KI-Einsatz</translation>
     </message>
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="74"/>
@@ -52,16 +52,6 @@
         <location filename="../qml/pages/AboutPage.qml" line="79"/>
         <source>Licenses</source>
         <translation>Lizenzen</translation>
-    </message>
-    <message>
-        <location filename="../qml/pages/AboutPage.qml" line="86"/>
-        <source>Markion is released under the MIT license.</source>
-        <translation>Markion wird unter der MIT-Lizenz veröffentlicht.</translation>
-    </message>
-    <message>
-        <location filename="../qml/pages/AboutPage.qml" line="87"/>
-        <source>Markdown is parsed with MD4C 0.5.2, © Martin Mitáš and contributors, MIT license.</source>
-        <translation>Markdown wird mit MD4C 0.5.2 verarbeitet, © Martin Mitáš und Mitwirkende, MIT-Lizenz.</translation>
     </message>
 </context>
 <context>
@@ -347,7 +337,7 @@
     <message>
         <location filename="../src/document.cpp" line="393"/>
         <source>The file does not exist, or Markion is not allowed to open files in this location. Markion can read files in your Documents and Downloads folders and on memory cards.</source>
-        <translation>Die Datei existiert nicht, oder Markion darf an diesem Ort keine Dateien öffnen. Markion kann Dateien in deinen Ordnern Dokumente und Downloads sowie auf Speicherkarten lesen.</translation>
+        <translation>Die Datei existiert nicht, oder Markion darf an diesem Ort keine Dateien öffnen. Markion kann Dateien in deinen Ordnern Documents und Downloads sowie auf Speicherkarten lesen.</translation>
     </message>
     <message>
         <location filename="../src/document.cpp" line="396"/>
@@ -528,7 +518,7 @@
     <message>
         <location filename="../qml/pages/StartPage.qml" line="69"/>
         <source>About</source>
-        <translation>Info</translation>
+        <translation>Über</translation>
     </message>
     <message>
         <location filename="../qml/pages/StartPage.qml" line="73"/>

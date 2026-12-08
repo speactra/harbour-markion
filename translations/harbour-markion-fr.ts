@@ -11,7 +11,7 @@
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="43"/>
         <source>A native Markdown reader for Sailfish OS.</source>
-        <translation>Un lecteur Markdown natif pour Sailfish OS.</translation>
+        <translation>Un lecteur Markdown conçu pour Sailfish OS.</translation>
     </message>
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="53"/>
@@ -52,16 +52,6 @@
         <location filename="../qml/pages/AboutPage.qml" line="79"/>
         <source>Licenses</source>
         <translation>Licences</translation>
-    </message>
-    <message>
-        <location filename="../qml/pages/AboutPage.qml" line="86"/>
-        <source>Markion is released under the MIT license.</source>
-        <translation>Markion est publié sous licence MIT.</translation>
-    </message>
-    <message>
-        <location filename="../qml/pages/AboutPage.qml" line="87"/>
-        <source>Markdown is parsed with MD4C 0.5.2, © Martin Mitáš and contributors, MIT license.</source>
-        <translation>Le Markdown est analysé avec MD4C 0.5.2, © Martin Mitáš et contributeurs, licence MIT.</translation>
     </message>
 </context>
 <context>
@@ -347,7 +337,7 @@
     <message>
         <location filename="../src/document.cpp" line="393"/>
         <source>The file does not exist, or Markion is not allowed to open files in this location. Markion can read files in your Documents and Downloads folders and on memory cards.</source>
-        <translation>Le fichier n’existe pas, ou Markion n’est pas autorisé à ouvrir des fichiers à cet emplacement. Markion peut lire les fichiers de vos dossiers Documents et Téléchargements ainsi que ceux des cartes mémoire.</translation>
+        <translation>Le fichier n’existe pas, ou Markion n’est pas autorisé à ouvrir des fichiers à cet emplacement. Markion peut lire les fichiers de vos dossiers Documents et Downloads ainsi que ceux des cartes mémoire.</translation>
     </message>
     <message>
         <location filename="../src/document.cpp" line="396"/>
@@ -500,12 +490,12 @@
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="143"/>
         <source>Grain texture</source>
-        <translation>Texture grainée</translation>
+        <translation>Texture granuleuse</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="144"/>
         <source>A fine matte grain over the background of all pages and the cover.</source>
-        <translation>Un grain fin et mat sur le fond de toutes les pages et de la vignette.</translation>
+        <translation>Un grain fin et mat sur le fond de toutes les pages et de la couverture.</translation>
     </message>
 </context>
 <context>

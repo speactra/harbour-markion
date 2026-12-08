@@ -11,7 +11,7 @@
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="43"/>
         <source>A native Markdown reader for Sailfish OS.</source>
-        <translation>Un lettore Markdown nativo per Sailfish OS.</translation>
+        <translation>Un lettore Markdown progettato per Sailfish OS.</translation>
     </message>
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="53"/>
@@ -52,16 +52,6 @@
         <location filename="../qml/pages/AboutPage.qml" line="79"/>
         <source>Licenses</source>
         <translation>Licenze</translation>
-    </message>
-    <message>
-        <location filename="../qml/pages/AboutPage.qml" line="86"/>
-        <source>Markion is released under the MIT license.</source>
-        <translation>Markion è distribuito con licenza MIT.</translation>
-    </message>
-    <message>
-        <location filename="../qml/pages/AboutPage.qml" line="87"/>
-        <source>Markdown is parsed with MD4C 0.5.2, © Martin Mitáš and contributors, MIT license.</source>
-        <translation>Il Markdown viene elaborato con MD4C 0.5.2, © Martin Mitáš e collaboratori, licenza MIT.</translation>
     </message>
 </context>
 <context>
@@ -251,7 +241,7 @@
     <message>
         <location filename="../qml/pages/DocumentPage.qml" line="461"/>
         <source>Tap another block to select up to it.</source>
-        <translation>Tocca un altro blocco per selezionare fino a quello.</translation>
+        <translation>Tocca un altro blocco per estendere la selezione fino a quello.</translation>
     </message>
     <message>
         <location filename="../qml/pages/DocumentPage.qml" line="469"/>
@@ -347,7 +337,7 @@
     <message>
         <location filename="../src/document.cpp" line="393"/>
         <source>The file does not exist, or Markion is not allowed to open files in this location. Markion can read files in your Documents and Downloads folders and on memory cards.</source>
-        <translation>Il file non esiste, oppure Markion non è autorizzato ad aprire file in questa posizione. Markion può leggere i file nelle cartelle Documenti e Download e sulle schede di memoria.</translation>
+        <translation>Il file non esiste, oppure Markion non è autorizzato ad aprire file in questa posizione. Markion può leggere i file nelle cartelle Documents e Downloads e sulle schede di memoria.</translation>
     </message>
     <message>
         <location filename="../src/document.cpp" line="396"/>

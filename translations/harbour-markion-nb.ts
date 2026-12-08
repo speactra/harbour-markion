@@ -11,7 +11,7 @@
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="43"/>
         <source>A native Markdown reader for Sailfish OS.</source>
-        <translation>En innebygd Markdown-leser for Sailfish OS.</translation>
+        <translation>En Markdown-leser utviklet for Sailfish OS.</translation>
     </message>
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="53"/>
@@ -31,7 +31,7 @@
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="66"/>
         <source>Development &amp; AI Disclosure</source>
-        <translation>Utvikling og KI-opplysning</translation>
+        <translation>Utvikling og bruk av KI</translation>
     </message>
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="74"/>
@@ -52,16 +52,6 @@
         <location filename="../qml/pages/AboutPage.qml" line="79"/>
         <source>Licenses</source>
         <translation>Lisenser</translation>
-    </message>
-    <message>
-        <location filename="../qml/pages/AboutPage.qml" line="86"/>
-        <source>Markion is released under the MIT license.</source>
-        <translation>Markion er utgitt under MIT-lisensen.</translation>
-    </message>
-    <message>
-        <location filename="../qml/pages/AboutPage.qml" line="87"/>
-        <source>Markdown is parsed with MD4C 0.5.2, © Martin Mitáš and contributors, MIT license.</source>
-        <translation>Markdown tolkes med MD4C 0.5.2, © Martin Mitáš og bidragsytere, MIT-lisens.</translation>
     </message>
 </context>
 <context>
@@ -347,7 +337,7 @@
     <message>
         <location filename="../src/document.cpp" line="393"/>
         <source>The file does not exist, or Markion is not allowed to open files in this location. Markion can read files in your Documents and Downloads folders and on memory cards.</source>
-        <translation>Filen finnes ikke, eller Markion har ikke lov til å åpne filer på dette stedet. Markion kan lese filer i mappene Dokumenter og Nedlastinger og på minnekort.</translation>
+        <translation>Filen finnes ikke, eller Markion har ikke lov til å åpne filer på dette stedet. Markion kan lese filer i mappene Documents og Downloads og på minnekort.</translation>
     </message>
     <message>
         <location filename="../src/document.cpp" line="396"/>
@@ -591,7 +581,7 @@
     <message>
         <location filename="../qml/pages/TextPage.qml" line="43"/>
         <source>Selection copied</source>
-        <translation>Merking kopiert</translation>
+        <translation>Markering kopiert</translation>
     </message>
     <message>
         <location filename="../qml/pages/TextPage.qml" line="61"/>
@@ -617,7 +607,7 @@
     <message>
         <location filename="../qml/pages/TextPage.qml" line="107"/>
         <source>Copy selection</source>
-        <translation>Kopier merking</translation>
+        <translation>Kopier markering</translation>
     </message>
 </context>
 <context>
