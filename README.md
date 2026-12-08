@@ -90,10 +90,27 @@ calls `local.markion.Markion.openFiles(as)` on `/local/markion/Markion` to open 
 
 ## Building
 
-Build from the project folder with the Sailfish SDK (target `SailfishOS-5.1.0.11-aarch64`):
+Release packages are built for aarch64 and armv7hl against the Sailfish OS 5.0 targets
+(`SailfishOS-5.0.0.62-aarch64`, `SailfishOS-5.0.0.62-armv7hl`), so they install on 5.0 and newer. Packages built
+against 5.1 require glibc 2.34 and do not install on 5.0.
 
-    sfdk -c target=SailfishOS-5.1.0.11-aarch64 -c no-pull-build-requires -c no-fix-version build
-    sfdk -c target=SailfishOS-5.1.0.11-aarch64 check RPMS/harbour-markion-*.aarch64.rpm
+The build runs in the project folder, so remove the previous architecture's build output before switching target:
+
+    rm -f *.o moc_*.cpp *.moc Makefile .qmake.stash harbour-markion translations/*.qm
+    sfdk -c target=SailfishOS-5.0.0.62-armv7hl -c no-pull-build-requires -c no-fix-version build
+
+Repeat for `SailfishOS-5.0.0.62-aarch64`.
+
+The Harbour validators bundled with the SDK predate the rules the store applies: the 5.0 one rejects the
+`mimehandler` provides from the desktop file, and the 5.1 one rejects binaries not linked against glibc 2.34. Check
+the packages with the current validator from
+[sdk-harbour-rpmvalidator](https://github.com/sailfishos/sdk-harbour-rpmvalidator) instead. With it cloned to
+`../.rpmvalidator`:
+
+    sfdk -c target=SailfishOS-5.1.0.11-armv7hl build-shell ../.rpmvalidator/rpmvalidation.sh \
+        -g ../.rpmvalidator RPMS/harbour-markion-*.armv7hl.rpm
+
+It warns that the binary does not link to `__libc_start_main@GLIBC_2.34`. That is expected for a 5.0 build.
 
 With the Docker build engine, if your user is not yet in the `docker` group, wrap each command in
 `sg docker -c '…'`.
@@ -112,8 +129,8 @@ Generated assets:
 
 ## Tests
 
-The tests run in the SDK build shell (aarch64 under qemu). If `sfdk` is not on your `PATH`, set `SFDK`, for example
-`SFDK='/path/to/SailfishOS/bin/sfdk -c target=SailfishOS-5.1.0.11-aarch64' tests/run.sh`.
+The tests run in the SDK build shell (under qemu). If `sfdk` is not on your `PATH`, set `SFDK`, for example
+`SFDK='/path/to/SailfishOS/bin/sfdk -c target=SailfishOS-5.0.0.62-aarch64' tests/run.sh`.
 
 - **`tests/run.sh`** covers:
   - parsing and rich text output
